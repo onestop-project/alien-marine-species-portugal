@@ -84,7 +84,7 @@ taxon <-
   mutate(
     # RECORD-LEVEL
     language = "en",
-    license = "my_license", # e.g. "http://creativecommons.org/publicdomain/zero/1.0/"
+    license = "CC-BY", # e.g. "http://creativecommons.org/publicdomain/zero/1.0/"
     rightsHolder = "MARE",
     datasetID = "my_dataset_doi",
     institutionCode = "MARE",
