@@ -1,6 +1,6 @@
 ---
 title: "Darwin Core mapping"
-subtitle: "For: Checklist of alien macrofungi in Portugal"
+subtitle: "For: Checklist of introduced marine species in Portugal"
 author:
 - Lien Reyserhove
 - Sanne Govaert
@@ -44,7 +44,7 @@ library(rgbif)          # To use GBIF services
 
 Create a data frame `raw`_data` from the source data:
 
-The data is maintained in [this Google Spreadsheet](https://docs.google.com/spreadsheets/d/1TBv5iPiPnSUSu36J0K6HxHu3pYs2A1rL/edit?gid=1283124273#gid=1283124273).
+The data is maintained in [this Google Spreadsheet](https://docs.google.com/spreadsheets/d/12K4gS6LF7QofgvbayzfXGWn6cMHmNG0Dw3PmWPbz8EE/edit?gid=1172557183#gid=1172557183).
 
 ```{r read_source_data}
 raw_data <- read_csv("https://docs.google.com/spreadsheets/d/e/2PACX-1vQQaI2UraS4oMPlHD_gyZjoLh2q4x4uEmNzZCPJNJIArg6AyuM4DPldT4ZwWGz88cZOsFxf9je_rDhA/pub?gid=1172557183&single=true&output=csv")

@@ -1,31 +1,87 @@
 taxonID,description,type,language
+100960,Temperate Northern Atlantic,native range,en
 101899,Tropical Atlantic,native range,en
 102005,Temperate Northern Atlantic (Cold Temperate Northwest Atlantic),native range,en
+102050,Temperate Northern Atlantic,native range,en
+102433,Temperate Northern Atlantic,native range,en
+102438,Temperate Northern Pacific,native range,en
 103551,Temperate Northern Atlantic,native range,en
 103552,Temperate Northern Atlantic,native range,en
 103554,Tropical Atlantic,native range,en
+103556,Temperate Northern Atlantic,native range,en
 103604,Temperate Northern,native range,en
 103604,Atlantic Tropical Atlantic,native range,en
 103606,Tropical Atlantic,native range,en
 103608,Temperate Northern Atlantic,native range,en
 103647,Temperate Northern Atlantic,native range,en
+103674,Temperate Northern Atlantic,native range,en
 103706,Tropical Atlantic,native range,en
 103718,Temperate Northern Atlantic,native range,en
 103732,Temperate Northern Atlantic,native range,en
+103756,Tropical Atlantic,native range,en
+103758,Temperate Northern Pacific,native range,en
+103761,Temperate Northern Atlantic,native range,en
+103788,Temperate Northern Atlantic + Tropical Atlantic,native range,en
+103790,Temperate Northern Atlantic,native range,en
+103793,Temperate Northern Atlantic,native range,en
+103853,Temperate Northern Atlantic,native range,en
 103862,Uncertain,native range,en
+103895,Uncertain,native range,en
+103926,Temperate Northern Pacific + Central Indo-Pacific + Temperate Australasia,native range,en
+103929,Temperate Northern Pacific,native range,en
+103936,Temperate Northern Pacific or Western Indo-Pacific,native range,en
 104262,Tropical Atlantic,native range,en
 106223,Central Indo-Pacific,native range,en
+106403,Tropical Atlantic,native range,en
 107379,Temperate Northern Atlantic,native range,en
+107412,Temperate Northern Atlantic,native range,en
+107414,Temperate Northern Atlantic,native range,en
+107451,Temperate Northern Pacific,native range,en
+107458,Temperate Northern Atlantic + Tropical Atlantic,native range,en
+109784,Temperate Northern Pacific,native range,en
+109818,Temperate Northern Atlantic,native range,en
 111158,Uncertain,native range,en
+111254,Temperate Northern Pacific,native range,en
+111527,Temperate Northern Atlantic,native range,en
+111592,Temperate Northern Pacific,native range,en
+117305,Tropical Atlantic + Western Indo-Paciifc,native range,en
 117313,Temperate Northern Atlantic,native range,en
+117348,Temperate Northern Atlantic,native range,en
 117428,Temperate Northern Atlantic (Black Sea),native range,en
+117768,Temperate Northern Pacific,native range,en
+117981,Temperate Northern Atlantic,native range,en
+117994,Temperate Northern Atlantic,native range,en
 122885,Temperate Northern Pacific,native range,en
 127054,Temperate Northern Atlantic,native range,en
+128548,Temperate Northern Atlantic,native range,en
+128901,Temperate Northern Pacific,native range,en
+130145,Temperate Northern Atlantic,native range,en
+130307,Temperate Northern Pacific,native range,en
 130881,Western Indo-Pacific,native range,en
 130902,Temperate Southern Africa,native range,en
+130988,Central Indo-Pacific,native range,en
+131002,Central Indo-Pacific,native range,en
+131011,Western Indo-Pacific,native range,en
+131168,Temperate Northern Pacific,native range,en
+131218,Central Indo-Pacific + Western Indo-Pacific + Temperate North Pacific + Temperate Australasia,native range,en
+131521,Temperate Southern Africa,native range,en
+131907,Uncertain,native range,en
+132762,Temperate Northern Atlantic,native range,en
 133214,Tropical Atlantic,native range,en
 133445,Temperate Northern Atlantic,native range,en
+138298,Uncertain,native range,en
 138963,Temperate Northern Atlantic,native range,en
+140429,Temperate Northern Atlantic,native range,en
+140430,Temperate Northern Pacific,native range,en
+140480,Temperate Northern Atlantic,native range,en
+140481,Temperate Northern Atlantic,native range,en
+140482,Temperate Northern Pacific,native range,en
+140835,Temperate Northern Pacific,native range,en
+140890,Western Indo-Pacific,native range,en
+141546,Temperate Northern Atlantic,native range,en
+141605,Uncertain,native range,en
+141850,Temperate Northern Atlantic,native range,en
+141919,Temperate Northern Atlantic,native range,en
 144438,Temperate Australasia,native range,en
 144439,Temperate Australasia,native range,en
 144442,Temperate Northern Pacific,native range,en
@@ -34,34 +90,89 @@ taxonID,description,type,language
 144511,Temperate South America,native range,en
 144512,Temperate Australasia,native range,en
 144521,Temperate Northern Pacific,native range,en
+144591,Temperate Australasia,native range,en
+144692,Temperate Australasia,native range,en
+144836,Temperate Northern Atlantic,native range,en
+144863,Temperate Australasia,native range,en
+144928,Temperate Northern Pacific,native range,en
 145091,Tropical Atlantic,native range,en
 145221,Western Indo-Pacific,native range,en
+145229,Temperate Northern Pacific,native range,en
 145297,Temperate Northern Pacific,native range,en
+145632,Uncertain,native range,en
+145721,Temperate Northern Pacific,native range,en
 145856,Temperate Northern Pacific,native range,en
+145868,Temperate Northern Pacific,native range,en
+147123,Temperate Australasia,native range,en
 148715,Temperate Northern Pacific,native range,en
+151523,Temperate Northern Atlantic,native range,en
+155202,Temperate Northern Atlantic,native range,en
+157441,Temperate South America,native range,en
+159306,Temperate Northern Atlantic,native range,en
 159313,Temperate Northern Atlantic,native range,en
 163275,Temperate South America,native range,en
 163275,Temperate Australasia,native range,en
 173223,Southern Ocean,native range,en
 181032,Temperate Australasia,native range,en
+181316,Western Indo-Pacific,native range,en
+181372,Temperate Northern Pacific,native range,en
 181580,Central Indo-Pacific,native range,en
+181776,Tropical Atlantic,native range,en
 182695,Tropical Eastern Pacific,native range,en
+192581,Tropical Atlantic,native range,en
+210371,Central Indo-Pacific,native range,en
+210726,Tropical Atlantic,native range,en
 211739,Western Indo-Pacific,native range,en
+212500,Tropical Atlantic,native range,en
+212506,Uncertain,native range,en
 214070,Temperate Northern Pacific,native range,en
+220727,Western Indo-Pacific,native range,en
+231749,Temperate Northern Atlantic,native range,en
+231750,Temperate Northern Pacific,native range,en
+232028,Temperate Northern Pacific,native range,en
 232221,Temperate Northern Pacific,native range,en
+232230,Temperate Northern Pacific,native range,en
+232604,Temperate Northern Atlantic,native range,en
+232888,Temperate Northern Pacific,native range,en
 233434,Temperate Northern Pacific,native range,en
+234026,Temperate Northern Atlantic,native range,en
 234137,Temperate South America,native range,en
+236157,Temperate Northern Pacific,native range,en
 236551,Western Indo-Pacific,native range,en
+236666,Temperate Australasia,native range,en
+238740,Temperate Northern Pacific,native range,en
 241175,Temperate Northern Atlantic,native range,en
+246150,Temperate Northern Atlantic,native range,en
+246608,Temperate Northern Pacific,native range,en
 249981,Tropical Atlantic,native range,en
 250126,Temperate Northern Pacific,native range,en
 252278,Central Indo-Pacific,native range,en
 252289,Tropical Atlantic,native range,en
 252565,Temperate Northern Pacific,native range,en
+255592,Temperate Northern Pacific,native range,en
+255984,Temperate Northern Pacific,native range,en
+255999,Temperate Northern Pacific,native range,en
+257397,Temperate Northern Pacific,native range,en
+261827,Temperate Northern Pacific + Tropical Eastern Pacific,native range,en
+290760,Temperate South America,native range,en
+295880,Temperate Northern Pacific,native range,en
+328934,Tropical Atlantic,native range,en
+334043,Western Indo-Pacific + Temperate Australasia + Temperate Northen Pacific,native range,en
+339200,Temperate Northern Pacific,native range,en
+353995,Temperate Northern Pacific,native range,en
+360352,Temperate Northern Pacific,native range,en
+362608,Temperate South America,native range,en
 370562,Temperate Northern Pacific,native range,en
+370564,Temperate Northern Pacific,native range,en
+371595,Temperate Australasia,native range,en
+372191,Temperate Northern Pacific,native range,en
+386329,Temperate South America,native range,en
+394827,Temperate Northern Atlantic,native range,en
 394848,Temperate Northern Pacific,native range,en
 394868,Temperate Northern Pacific,native range,en
 394868,Tropical Eastern Pacific,native range,en
+395036,Tropical Eastern Pacific,native range,en
+395045,Temperate Northern Atlantic,native range,en
 395098,Western Indo-Pacific,native range,en
 395099,Temperate Northern Pacific,native range,en
 397026,Temperate Northern Atlantic,native range,en
@@ -69,24 +180,61 @@ taxonID,description,type,language
 421137,Central Indo-Pacific,native range,en
 421138,Tropical Atlantic,native range,en
 421139,Temperate South America,native range,en
+421539,Temperate Northern Atlantic,native range,en
+421577,Temperate Northern Pacific + Tropical Eastern Pacific,native range,en
+422086,Temperate Northern Atlantic,native range,en
+422363,Tropical Atlantic,native range,en
 430999,Temperate Northern Atlantic,native range,en
+443955,Temperate Northern Atlantic,native range,en
+462518,Temperate Northern Pacific,native range,en
+465540,Temperate Northern Atlantic,native range,en
 468256,Central Indo-Pacific,native range,en
 488687,Central Indo-Pacific,native range,en
+491858,Central Indo-Pacific,native range,en
+494791,Temperate Northern Pacific,native range,en
 494896,Temperate Australasia,native range,en
+495386,Temperate Australasia,native range,en
+495597,Temperate Northern Pacific,native range,en
+496180,Central Indo-Pacific,native range,en
 496188,Temperate Northern Pacific,native range,en
+499665,Temperate Northern Pacific,native range,en
 505946,Temperate Northern Pacific,native range,en
 512207,Tropical Atlantic,native range,en
+526670,Western Indo-Pacific,native range,en
+535477,Temperate Northern Atlantic,native range,en
+558835,Temperate Northern Atlantic,native range,en
+558845,Temperate Northern Pacific,native range,en
+573180,Tropical Atlantic,native range,en
 573293,Temperate Northern Pacific,native range,en
+578702,Temperate Northern Pacific,native range,en
 624303,Temperate Australasia,native range,en
+625012,Temperate Northern Pacific,native range,en
+625984,Central Indo-Pacific,native range,en
+660661,Temperate Northern Pacific,native range,en
+689178,Temperate Northern Atlantic,native range,en
+699639,Temperate Northern Pacific,native range,en
 712167,Temperate Australasia,native range,en
 717572,Temperate Northern Atlantic,native range,en
 730437,Temperate South America,native range,en
+744390,Temperate Northern Atlantic,native range,en
+747461,Tropical Atlantic + Temperate Northern Pacific,native range,en
+816025,Temperate Northern Pacific,native range,en
 834016,Temperate Northern Atlantic,native range,en
 834018,Temperate Northern Atlantic,native range,en
 834018,Tropical Atlantic,native range,en
+836033,Temperate Northern Pacific,native range,en
 836896,Temperate Northern Pacific,native range,en
 848025,Temperate South America,native range,en
 851581,Tropical Atlantic,native range,en
 851589,Temperate Northern Atlantic,native range,en
+871081,Temperate Northern Atlantic,native range,en
+871082,Temperate Northern Atlantic,native range,en
+876640,Temperate Northern Atlantic,native range,en
+876816,Temperate Northern Atlantic,native range,en
 888425,Tropical Atlantic,native range,en
 888427,Temperate Northern Atlantic,native range,en
+888472,Central Indo-Pacific,native range,en
+934692,Temperate Northern Atlantic,native range,en
+1027787,Temperate Northern Atlantic,native range,en
+1039387,Temperate Northern Pacific,native range,en
+1264073,Temperate Northern Atlantic,native range,en
